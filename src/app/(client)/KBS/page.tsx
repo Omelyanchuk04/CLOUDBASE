@@ -26,7 +26,7 @@ export default function KbsPage() {
           path: ROUTES.kbs,
           offers: [
             { name: "Встановлення KBS", minPrice: 1500, unit: "разово" },
-            { name: "Технічна підтримка KBS", minPrice: 1200, unit: "на місяць" },
+            { name: "Технічна підтримка KBS", minPrice: 1500, unit: "на місяць" },
             { name: "Доробки KBS на замовлення" },
             { name: "KBS у хмарі", price: 700, unit: "робоче місце на місяць" },
           ],

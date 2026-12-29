@@ -27,7 +27,7 @@ export default function BasPage() {
           path: ROUTES.bas,
           offers: [
             { name: "Встановлення BAS", minPrice: 1500, unit: "разово" },
-            { name: "Супровід BAS", minPrice: 1200, unit: "на місяць" },
+            { name: "Супровід BAS", minPrice: 1500, unit: "на місяць" },
             { name: "Доробки для BAS" },
             { name: "BAS у хмарі", price: 700, unit: "робоче місце на місяць" },
           ],
